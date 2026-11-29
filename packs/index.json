@@ -854,5 +854,13 @@
     "wordCount": 10,
     "data": "packs/news-2026-12-01.json",
     "youtube_url": ""
+  },
+  {
+    "id": "2026-12-02",
+    "date": "2026-12-02",
+    "title": "New satellite pictures show that some African cities are sinking",
+    "wordCount": 10,
+    "data": "packs/news-2026-12-02.json",
+    "youtube_url": ""
   }
 ]
