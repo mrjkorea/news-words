@@ -870,5 +870,13 @@
     "wordCount": 10,
     "data": "packs/news-2026-12-03.json",
     "youtube_url": ""
+  },
+  {
+    "id": "2026-12-04",
+    "date": "2026-12-04",
+    "title": "Spain's young workers cannot afford to leave their parents' homes",
+    "wordCount": 10,
+    "data": "packs/news-2026-12-04.json",
+    "youtube_url": ""
   }
 ]
