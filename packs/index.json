@@ -886,5 +886,13 @@
     "wordCount": 10,
     "data": "packs/news-2026-12-07.json",
     "youtube_url": ""
+  },
+  {
+    "id": "2026-12-08",
+    "date": "2026-12-08",
+    "title": "America's big share markets open almost all day and night",
+    "wordCount": 10,
+    "data": "packs/news-2026-12-08.json",
+    "youtube_url": ""
   }
 ]
