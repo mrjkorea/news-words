@@ -910,5 +910,13 @@
     "wordCount": 10,
     "data": "packs/news-2026-12-10.json",
     "youtube_url": ""
+  },
+  {
+    "id": "2026-12-11",
+    "date": "2026-12-11",
+    "title": "Two British men come home after eighteen years in a Dubai prison",
+    "wordCount": 10,
+    "data": "packs/news-2026-12-11.json",
+    "youtube_url": ""
   }
 ]
