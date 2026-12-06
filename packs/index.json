@@ -878,5 +878,13 @@
     "wordCount": 10,
     "data": "packs/news-2026-12-04.json",
     "youtube_url": ""
+  },
+  {
+    "id": "2026-12-07",
+    "date": "2026-12-07",
+    "title": "Hospitals fill early as flu arrives weeks ahead of normal",
+    "wordCount": 10,
+    "data": "packs/news-2026-12-07.json",
+    "youtube_url": ""
   }
 ]
