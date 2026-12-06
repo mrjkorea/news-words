@@ -894,5 +894,13 @@
     "wordCount": 10,
     "data": "packs/news-2026-12-08.json",
     "youtube_url": ""
+  },
+  {
+    "id": "2026-12-09",
+    "date": "2026-12-09",
+    "title": "A strong El Niño brings floods to one coast and fires to another",
+    "wordCount": 10,
+    "data": "packs/news-2026-12-09.json",
+    "youtube_url": ""
   }
 ]
