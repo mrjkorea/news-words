@@ -902,5 +902,13 @@
     "wordCount": 10,
     "data": "packs/news-2026-12-09.json",
     "youtube_url": ""
+  },
+  {
+    "id": "2026-12-10",
+    "date": "2026-12-10",
+    "title": "Britain tells game companies to protect children from loot boxes",
+    "wordCount": 10,
+    "data": "packs/news-2026-12-10.json",
+    "youtube_url": ""
   }
 ]
