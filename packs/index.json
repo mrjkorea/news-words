@@ -918,5 +918,13 @@
     "wordCount": 10,
     "data": "packs/news-2026-12-11.json",
     "youtube_url": ""
+  },
+  {
+    "id": "2026-12-14",
+    "date": "2026-12-14",
+    "title": "Scientists find thirty giant bubbles in our own galaxy",
+    "wordCount": 10,
+    "data": "packs/news-2026-12-14.json",
+    "youtube_url": ""
   }
 ]
