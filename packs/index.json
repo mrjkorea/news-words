@@ -958,5 +958,45 @@
     "wordCount": 10,
     "data": "packs/news-2026-12-18.json",
     "youtube_url": ""
+  },
+  {
+    "id": "2026-12-21",
+    "date": "2026-12-21",
+    "title": "A smartwatch step drop may warn of knee arthritis",
+    "wordCount": 10,
+    "data": "packs/news-2026-12-21.json",
+    "youtube_url": ""
+  },
+  {
+    "id": "2026-12-22",
+    "date": "2026-12-22",
+    "title": "China's artificial sun runs for five and a half hours",
+    "wordCount": 10,
+    "data": "packs/news-2026-12-22.json",
+    "youtube_url": ""
+  },
+  {
+    "id": "2026-12-23",
+    "date": "2026-12-23",
+    "title": "Two rare oryx calves born as their species recovers",
+    "wordCount": 10,
+    "data": "packs/news-2026-12-23.json",
+    "youtube_url": ""
+  },
+  {
+    "id": "2026-12-24",
+    "date": "2026-12-24",
+    "title": "Japan raises interest rates to a thirty-one year high",
+    "wordCount": 10,
+    "data": "packs/news-2026-12-24.json",
+    "youtube_url": ""
+  },
+  {
+    "id": "2026-12-25",
+    "date": "2026-12-25",
+    "title": "Vancouver Whitecaps win their first MLS Cup",
+    "wordCount": 10,
+    "data": "packs/news-2026-12-25.json",
+    "youtube_url": ""
   }
 ]
